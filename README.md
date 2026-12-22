@@ -1,23 +1,20 @@
 # Stairville Candle Spot 1 WW
 
-Eine private, nicht kommerzielle Weihnachtsparodie
-im Stil einer Thomann-Produktseite.
+Dieses Projekt wurde ausschließlich als privates
+Weihnachtsgeschenk erstellt.
 
-## Über das Projekt
+Die Webseite ist eine humorvolle Nachbildung einer
+Produktseite des Musikhauses Thomann und dient
+ausschließlich der persönlichen Unterhaltung.
 
-Der Stairville Candle Spot 1 WW ist ein fiktiver
-Scheinwerfer auf Basis klassischer Echtflammtechnologie.
+Das dargestellte Produkt „Stairville Candle Spot 1 WW“
+ist fiktiv und nicht im Handel erhältlich.
 
-Die Webseite wurde als humorvolles Weihnachtsgeschenk
-für  Führungskräfte aus der Lichtabteilung erstellt.
+## Hinweis
 
-## Rechtlicher Hinweis
-
-Dieses Projekt ist eine privat erstellte,
-nicht kommerzielle Parodie.
-
-Das dargestellte Produkt ist fiktiv und
-nicht im Handel erhältlich.
-
-Es besteht keine offizielle Verbindung zur
+Dieses Projekt verfolgt keinerlei kommerzielle Zwecke
+und steht in keiner offiziellen Verbindung zur
 Thomann GmbH oder zur Marke Stairville.
+
+Sämtliche Marken, Logos und geschützten Inhalte
+gehören ihren jeweiligen Rechteinhabern.
